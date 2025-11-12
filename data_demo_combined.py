@@ -292,7 +292,7 @@ class FrequencyChartWithLimits(BaseFrequencyChart):
     #使用方式清晰
 if __name__ == '__main__':
     # 读取原始数据
-    df = pd.read_csv('Jade_EVT_Omnia_Combined_Auto-0704.csv',header=1)
+    df = pd.read_csv('Jade_EVT_Omnia_Combined_Auto-0704.csv', header=1)
 
     df_1 = df.iloc[:,0:23].drop(df.columns[15],axis=1)
     #直接跳过第四行（PDCA）
